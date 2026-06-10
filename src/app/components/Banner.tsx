@@ -146,7 +146,7 @@ return ( <section> <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 p-4">
         </a>
 
         <a
-          href="/images/CV.pdf"
+          href="/images/CV-Marco de León.pdf"
           download
           className="
           px-6 py-3
