@@ -130,20 +130,10 @@ return (
                 </h2>
 
                 <p className="text-base md:text-lg mb-4 text-justify">
-                    Soy estudiante de Ingeniería en Informática y Sistemas con
-                    cierre de cursos y experiencia en soporte técnico, redes y
-                    desarrollo de software.
+                    Soy Ingeniero en Informática y Sistemas con más de 4 años de experiencia en el área tecnológica, principalmente en soporte técnico, redes e infraestructura. A lo largo de mi experiencia profesional he participado en la administración de equipos y servicios, resolución de problemas técnicos y atención a usuarios.
 
-                    Cuento con más de 4 años trabajando en el área tecnológica,
-                    participando en tareas de soporte, infraestructura y
-                    resolución de problemas técnicos.
+También cuento con experiencia en desarrollo de software y aplicaciones web, trabajando con tecnologías como Java, Spring Boot, React, Next.js y bases de datos SQL. Me interesa seguir creciendo profesionalmente en el desarrollo de soluciones tecnológicas, combinando mis conocimientos de infraestructura y software para crear aplicaciones eficientes, escalables y orientadas a las necesidades de los usuarios y las organizaciones.
 
-                    Paralelamente, he desarrollado proyectos web utilizando
-                    Java, Spring Boot, React, Next.js y bases de datos SQL.
-
-                    Disfruto aprender nuevas tecnologías, enfrentar retos
-                    técnicos y crear soluciones que aporten valor a los usuarios
-                    y a las organizaciones.
                 </p>
 
                 <div className="flex flex-row mt-8">

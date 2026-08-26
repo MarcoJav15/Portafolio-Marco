@@ -50,9 +50,10 @@ return ( <section> <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 p-4">
 </div>
 
       <p className="text-gray-400 text-lg mb-6 max-w-2xl">
-        Estudiante de Ingeniería en Sistemas con cierre de cursos y más de
-        4 años de experiencia en soporte técnico, redes e infraestructura.
-        Apasionado por el desarrollo backend, APIs REST y aplicaciones web modernas.
+ Ingeniero en Informática y Sistemas con más de 4 años de experiencia en soporte técnico, redes e infraestructura. 
+ Con experiencia en desarrollo backend, APIs REST y aplicaciones web modernas utilizando tecnologías como Java, Spring Boot, React y Next.js. 
+ Orientado a la resolución de problemas, el aprendizaje continuo y el desarrollo de soluciones tecnológicas eficientes.
+
       </p>
 
       <div className="space-y-2 mb-6">
@@ -124,7 +125,6 @@ return ( <section> <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 p-4">
       <div className="mb-8 text-gray-400 text-sm">
 
         <p>📍 Guatemala</p>
-        <p>💼 Disponible para oportunidades remotas</p>
 
       </div>
 
